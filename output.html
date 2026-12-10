@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Source Code Generator</title>
+<link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+<pre>
+<span class="preprocessor">#include &lt;stdio.h&gt;</span>
+
+<span class="comment">/* 
+ * Multi-line Comment:
+ * Test program for s2html syntax highlighter engine.
+ */</span>
+
+<span class="preprocessor">#define MAX_COUNT 100 // Single-line comment: Preprocessor macro definition</span>
+
+<span class="keyword">int</span> main()
+{
+    <span class="comment">// Print a simple string literal</span>
+    printf(<span class="string">"Hello, World!\n"</span>);
+
+    <span class="keyword">int</span> number = <span class="numeric_constant">42</span>;
+    <span class="keyword">float</span> pi = <span class="numeric_constant">3.14159</span>;
+
+    <span class="keyword">if</span> (number &lt; MAX_COUNT)
+    {
+        printf(<span class="string">"Number is within limits: %f\n"</span>, pi);
+    }
+    <span class="keyword">else</span>
+    {
+        printf(<span class="string">"Limit exceeded!\n"</span>);
+    }
+
+    <span class="keyword">return</span> <span class="numeric_constant">0</span>;
+}</pre>
+</body>
+</html>
